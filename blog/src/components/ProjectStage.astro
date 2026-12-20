@@ -2,7 +2,7 @@
 import type { ImageMetadata } from "astro";
 import { Image } from "astro:assets";
 import octocountsImg from "@/assets/projects/octocounts.png";
-import echopodImg from "@/assets/projects/echopod.png";
+import eardriftImg from "@/assets/projects/eardrift.png";
 import fusebarImg from "@/assets/projects/fusebar.png";
 import ketsuinImg from "@/assets/projects/ketsuin.png";
 import qwenasrImg from "@/assets/projects/qwenasr.png";
@@ -16,7 +16,7 @@ type Props = {
 
 const projectImages: Record<string, ImageMetadata> = {
   octocounts: octocountsImg,
-  echopod: echopodImg,
+  eardrift: eardriftImg,
   fusebar: fusebarImg,
   ketsuin: ketsuinImg,
   qwenasr: qwenasrImg,
@@ -72,7 +72,7 @@ const image = projectImages[slug];
   :global(.project-card:focus-within) .project-image {
     transform: translateY(-5px);
   }
-  [data-project="echopod"] {
+  [data-project="eardrift"] {
     background: #b7d8cf;
   }
   [data-project="octocounts"] {
@@ -90,7 +90,7 @@ const image = projectImages[slug];
   :global([data-theme="dark"]) .project-stage {
     background: #273953;
   }
-  :global([data-theme="dark"]) [data-project="echopod"] {
+  :global([data-theme="dark"]) [data-project="eardrift"] {
     background: #234941;
   }
   :global([data-theme="dark"]) [data-project="octocounts"] {

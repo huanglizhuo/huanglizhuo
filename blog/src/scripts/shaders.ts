@@ -87,7 +87,7 @@ const PRESETS: Record<string, Preset> = {
     themed: lostTone,
   },
   // Podcast audio.
-  echopod: {
+  eardrift: {
     layers: () => [
       {
         type: "RadialGradient",

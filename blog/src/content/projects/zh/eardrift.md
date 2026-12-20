@@ -1,8 +1,8 @@
 ---
-title: EchoPod
+title: EarDrift
 tagline: 基于 AI 字幕的语言学习应用，把你喜欢的播客变成互动式双语学习材料。
-url: https://echopod.clothpath.com/
-domain: echopod.clothpath.com
+url: https://eardrift.com/
+domain: eardrift.com
 order: 1
 highlights:
   - iOS · Android 内测
@@ -16,13 +16,13 @@ facts:
   - label: 训练方向
     value: 听力与口语
 faq:
-  - question: EchoPod 是做什么的？
+  - question: EarDrift 是做什么的？
     answer: 语言学习。它把你喜欢的播客变成互动式双语学习材料，字幕与播放实时同步。
   - question: 支持哪些平台？
     answer: 已上架 iOS App Store，Android 处于内测阶段。
 ---
 
-EchoPod 把你喜欢的播客变成互动式双语学习材料：字幕与播放实时同步，引导式跟读练习训练听说能力。
+EarDrift 把你喜欢的播客变成互动式双语学习材料：字幕与播放实时同步，引导式跟读练习训练听说能力。
 
 ## 核心功能
 

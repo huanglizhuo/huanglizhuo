@@ -1,8 +1,8 @@
 ---
-title: EchoPod
+title: EarDrift
 tagline: A language-learning app that turns your favorite podcasts into interactive bilingual study material with AI subtitles.
-url: https://echopod.clothpath.com/
-domain: echopod.clothpath.com
+url: https://eardrift.com/
+domain: eardrift.com
 order: 1
 highlights:
   - iOS · Android alpha
@@ -16,13 +16,13 @@ facts:
   - label: Trains
     value: Listening and speaking
 faq:
-  - question: What is EchoPod for?
+  - question: What is EarDrift for?
     answer: Language learning. It turns your favorite podcasts into interactive bilingual study material, with subtitles and playback in sync.
   - question: Which platforms are supported?
     answer: Available on the iOS App Store, with an Android alpha program.
 ---
 
-EchoPod turns your favorite podcasts into interactive bilingual study material: subtitles and playback stay in sync, and guided echoing sessions train your listening and speaking.
+EarDrift turns your favorite podcasts into interactive bilingual study material: subtitles and playback stay in sync, and guided echoing sessions train your listening and speaking.
 
 ## Key features
 

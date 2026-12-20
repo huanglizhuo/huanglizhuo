@@ -19,13 +19,13 @@ colors:
   dark-muted-foreground: '#b0bdd8'
   dark-border: '#33415e'
   stage: '#c8d8eb'
-  stage-echopod: '#b7d8cf'
+  stage-eardrift: '#b7d8cf'
   stage-octocounts: '#c6cee9'
   stage-fusebar: '#b6cbed'
   stage-ketsuin: '#e4cfb8'
   stage-qwenasr: '#d6c6df'
   dark-stage: '#273953'
-  dark-stage-echopod: '#234941'
+  dark-stage-eardrift: '#234941'
   dark-stage-octocounts: '#303957'
   dark-stage-ketsuin: '#4b3c2f'
   dark-stage-qwenasr: '#44364e'
@@ -126,7 +126,7 @@ The visual system is mostly flat. Muted product-specific image fields create sep
 Cobalt accent supplies display text, links, arrows and focus. The dark-theme accent is pale blue; accent-foreground remains the contrasting selection text.
 
 ### Secondary
-The screenshot fields use seafoam for EchoPod, periwinkle for OctoCounts, pale blue for FuseBar, sand for Ketsuin and lilac for QwenASR. They identify the work rather than introduce new control colors. Dark mode has corresponding subdued fields; FuseBar uses the shared dark-stage color.
+The screenshot fields use seafoam for EarDrift, periwinkle for OctoCounts, pale blue for FuseBar, sand for Ketsuin and lilac for QwenASR. They identify the work rather than introduce new control colors. Dark mode has corresponding subdued fields; FuseBar uses the shared dark-stage color.
 
 ### Neutral
 Background is cool paper, foreground is deep navy, surface is white, and muted-foreground carries secondary copy. Muted supplies quiet fills; border separates sections. Dark-prefixed tokens describe the active dark theme. Theme switching changes the semantic CSS variables, not component structure.
